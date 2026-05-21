@@ -1,0 +1,3 @@
+启动版本：node :16.18.1
+1、umi-plugin-locale\lib\locale报错 单独安装 umi-plugin-locale
+2、Error: Cannot find module 'bson'  单独安装bson
